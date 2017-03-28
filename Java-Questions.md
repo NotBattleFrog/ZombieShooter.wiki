@@ -18,8 +18,7 @@
 8. What is the difference between the “==” operator and the “equals” method?  
  _Ans_ == is use in a boolean statement that contains numbers, but equals use with words or sentences.
 9. What is the difference between the “String”, “StringBuilder”, and “StringBuffer” classes?  
- _Ans_ String value can be change, but it will create a new object instead. StringBuilder and StringBuffer value can be  
-change without being create as a new object. StringBuffer is thread safe,but StringBuilder is not. 
+ _Ans_ String value can be change, but it will create a new object instead. StringBuilder and StringBuffer value can be change without being create as a new object. StringBuffer is thread safe,but StringBuilder is not. 
 10. What is the difference between the “final” keyword and the “finally” keyword?  
  _Ans_ final is use to make instant variables, but finally is use for catching exception.
 11. What are Java’s “enum” classes?  
