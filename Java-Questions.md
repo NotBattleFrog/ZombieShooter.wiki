@@ -1,7 +1,5 @@
 1. Why is Java called the “Platform Independent Programming Language”?  
- _Ans_
-***
-  Java is called the “Platform Independent Programming Language” because java files can be compile and run on any
+ _Ans_ Java is called the “Platform Independent Programming Language” because java files can be compile and run on any
        platform without rewriting it.                
 2. What is the difference between JDK and JRE?  
  _Ans_  JDK have tools like compilers and debuggers , but JRE is the subset of JDK that contains components to run  
