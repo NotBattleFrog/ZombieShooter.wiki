@@ -2,8 +2,7 @@
  _Ans_ Java is called the “Platform Independent Programming Language” because java files can be compile and run on any
        platform without rewriting it.                
 2. What is the difference between JDK and JRE?  
- _Ans_  JDK have tools like compilers and debuggers , but JRE is the subset of JDK that contains components to run  
-       Java applications.      
+ _Ans_  JDK have tools like compilers and debuggers , but JRE is the subset of JDK that contains components to run Java applications.      
 3. What are the primitive data types supported by Java? What is “Autoboxing and Unboxing”?   
  _Ans_ The primitive data types are byte,short,int,long,float,double,boolean,and char.
       Autoboxing is the conversion of  primitive data types(int) into wrapper class(Integer).
