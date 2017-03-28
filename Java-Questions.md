@@ -4,9 +4,9 @@
 2. What is the difference between JDK and JRE?  
  _Ans_  JDK have tools like compilers and debuggers , but JRE is the subset of JDK that contains components to run Java applications.      
 3. What are the primitive data types supported by Java? What is “Autoboxing and Unboxing”?   
- _Ans_ The primitive data types are byte,short,int,long,float,double,boolean,and char.
-      Autoboxing is the conversion of  primitive data types(int) into wrapper class(Integer).
-      Unboxing is the opposite of Autoboxing(Interger to int).
+ _Ans_ The primitive data types are byte,short,int,long,float,double,boolean,and char.  
+      Autoboxing is the conversion of  primitive data types(int) into wrapper class(Integer).  
+      Unboxing is the opposite of Autoboxing(Interger to int).  
 4. What does the “static” keyword as seen in “public static void main(String[] args)” mean?  
  _Ans_ It means that it doesn't only belong to this main, it shares.
 5. Why can’t you access “non-static variables” in the “static” context?  
